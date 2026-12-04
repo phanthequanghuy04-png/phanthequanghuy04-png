@@ -22,6 +22,7 @@ I fix bugs fast, turn Figma designs into clean React landing pages, and build sm
 - [Emerald Bao Vinh — Real Estate (Next.js)](https://emerald-bao-vinh-nextjs.vercel.app/) — Next.js 16 migration
 - [Emerald Bao Vinh — Real Estate (React)](https://phanthequanghuy04-png.github.io/emerald-bao-vinh/) — React + Express + MySQL
 - [Camping Shop — E-commerce (React + Express + MySQL)](https://phanthequanghuy04-png.github.io/camping-shop/) — online store with listings, cart, and checkout
+- [Alpine Coat — High-End Painting Company Landing Page](https://phanthequanghuy04-png.github.io/high-end-painting-landing/) — fictional premium painting-company landing (React + GSAP + Lenis); Lighthouse mobile 91, desktop 86, Accessibility 100, axe 0 violations
 
 ## Specialty demos
 - 🌐 **Multilingual sites (EN/VI, next-intl)** — [multilingual-demo](https://phanthequanghuy04-png.github.io/multilingual-demo/)
