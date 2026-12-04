@@ -27,7 +27,7 @@ I fix bugs fast, turn Figma designs into clean React landing pages, and build sm
 - 🌐 **Multilingual sites (EN/VI, next-intl)** — [multilingual-demo](https://phanthequanghuy04-png.github.io/multilingual-demo/)
 - ♿ **Accessibility (WCAG)** — [audit + fixes on the Figma demo](https://github.com/phanthequanghuy04-png/figma-to-react-landing-demo/blob/main/WCAG-AUDIT.md) (axe 0 Critical/Serious, Lighthouse Accessibility 100)
 - 🧩 **Chrome extensions (Manifest V3)** — [Quick Notes Pro](https://github.com/phanthequanghuy04-png/chrome-extension-demo)
-- 🚀 **Astro static sites** — [Hue café landing](https://phanthequanghuy04-png.github.io/astro-hue-cafe-landing/) (Lighthouse mobile 96, desktop 100)
+- 🚀 **Astro static sites** — [Hue café landing](https://phanthequanghuy04-png.github.io/astro-hue-cafe-landing/) (Lighthouse mobile 92–100, median 95; desktop 100)
 - ✉️ **HTML email templates** — [html-email-templates](https://github.com/phanthequanghuy04-png/html-email-templates) ([live preview](https://phanthequanghuy04-png.github.io/html-email-templates/))
 
 ## Find me
